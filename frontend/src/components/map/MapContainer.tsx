@@ -6,9 +6,7 @@ import StateTierLayer from './tiers/StateTierLayer';
 import ClusterTierLayer from './tiers/ClusterTierLayer';
 import StoreTierLayer from './tiers/StoreTierLayer';
 
-const MAP_STYLE_ID = 'bf9fc7f7b0aa2c00'; 
-
-const MAP_OPTIONS: google.maps.MapOptions = {
+const MAP_OPTIONS = {
     disableDefaultUI: false,
     zoomControl: true,
     mapTypeControl: false,

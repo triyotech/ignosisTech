@@ -2,8 +2,6 @@ import React from 'react';
 import { AdvancedMarker } from '@vis.gl/react-google-maps';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useStateCounts } from '../../../hooks/useMapData';
-import { useAppDispatch } from '../../../store';
-import { setZoom, setBounds } from '../../../store/mapSlice';
 import { formatCount, STATE_ABBREVIATIONS } from '../../../utils/mapUtils';
 import type { StateCount } from '../../../types';
 
@@ -36,7 +34,7 @@ const StateTierLayer: React.FC = () => {
 
     if (isLoading || !data?.data) return null;
 
-    const handleStateClick = (item: StateCount) => {
+    const handleStateClick = (_item: StateCount) => {
         // Zoom into the state when clicked
     };
 

@@ -39,7 +39,7 @@ const ClusterMarker: React.FC<{
 };
 
 const ClusterTierLayer: React.FC = () => {
-    const { data, isLoading } = useClusters();
+    const { data } = useClusters();
     const map = useMap();
 
     const handleClusterClick = (point: ClusterPoint) => {

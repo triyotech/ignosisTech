@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useRef, useState, useCallback } from 'react';
-import type { Map as GoogleMap } from '@vis.gl/react-google-maps';
+
 
 interface MapContextValue {
     mapRef: React.MutableRefObject<google.maps.Map | null>;

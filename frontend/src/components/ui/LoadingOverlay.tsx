@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useAppSelector } from '../../store';
+
 import { useIsFetching } from '@tanstack/react-query';
 
 const LoadingOverlay: React.FC = () => {

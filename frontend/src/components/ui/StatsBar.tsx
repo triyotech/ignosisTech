@@ -11,7 +11,7 @@ const TIER_INFO = [
 ];
 
 const StatsBar: React.FC = () => {
-    const { tier, zoom } = useAppSelector((s) => s.map);
+    const { tier } = useAppSelector((s) => s.map);
     const stateData = useStateCounts();
     const clusterData = useClusters();
     const storeData = useStores();

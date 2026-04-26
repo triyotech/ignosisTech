@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { AdvancedMarker, InfoWindow } from '@vis.gl/react-google-maps';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useStores } from '../../../hooks/useMapData';
