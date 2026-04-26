@@ -11,7 +11,7 @@
         "noImplicitAny": false,
         "strictPropertyInitialization": false,
         "forceConsistentCasingInFileNames": true,
-        "noEmit": true,
+        "noEmit": false,
         "esModuleInterop": true,
         "moduleResolution": "node",
         "resolveJsonModule": true,
